@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Questionario — La Sfida Strength to Strength</title>
+<meta name="description" content="Compila il tuo questionario per la Sfida Strength to Strength. Circa cinque minuti.">
+<link rel="canonical" href="https://lawrenceadjah.com/it/s2s/intake">
+<link rel="alternate" hreflang="x-default" href="https://lawrenceadjah.com/s2s/intake">
+<link rel="alternate" hreflang="en" href="https://lawrenceadjah.com/s2s/intake">
+<link rel="alternate" hreflang="es" href="https://lawrenceadjah.com/es/s2s/intake">
+<link rel="alternate" hreflang="fr" href="https://lawrenceadjah.com/fr/s2s/intake">
+<link rel="alternate" hreflang="it" href="https://lawrenceadjah.com/it/s2s/intake">
+<link rel="alternate" hreflang="pt-BR" href="https://lawrenceadjah.com/pt/s2s/intake">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" type="image/jpeg" href="/favicon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62,900&family=Jost:wght@400;500;600&family=Spectral:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/s2s/s2s.css">
+<!-- Address suggestions use Places API (New) through the counseling app; no browser key or map is loaded. -->
+<meta name="s2s-places-endpoint" content="https://counseling.lawrenceadjah.com/api/s2s/places">
+<style>
+#address-host { position: relative; }
+#address-suggestions { position: absolute; z-index: 10; top: 100%; left: 0; right: 0; background: #fff; border: 1px solid #8e867b; box-shadow: 0 8px 20px #14110e20; max-height: 240px; overflow-y: auto; }
+#address-suggestions[hidden] { display: none; }
+#address-suggestions button { display: block; width: 100%; padding: 10px 14px; border: 0; border-bottom: 1px solid #e7e3da; background: #fff; color: #14110e; text-align: left; font: 15px Jost, sans-serif; cursor: pointer; }
+#address-suggestions button:hover, #address-suggestions button:focus { background: #f3f1ec; }
+.address-attribution { padding: 7px 14px; font: normal 12px/1.4 Roboto, Arial, sans-serif; color: #5e5e5e; text-align: right; white-space: nowrap; }
+</style>
+<!-- Where the intake is recorded: the counseling practice, so every S2S participant lands with every other intake. -->
+<meta name="s2s-intake-endpoint" content="https://counseling.lawrenceadjah.com/api/s2s/intake">
+<script src="/assets/s2s/lang.js"></script>
+<script>window.S2S_I18N={"Choose one":"Scegli un’opzione","See the expectations":"Vedi le aspettative","Street, city, state and postal code":"Via, città, stato e codice postale","Please enter your address.":"Inserisci il tuo indirizzo.","Sending…":"Invio in corso…","Something went wrong. Please try again, or email la@lawrenceadjah.com.":"Qualcosa è andato storto. Riprova, oppure scrivi a la@lawrenceadjah.com.","We received your inquiry.":"Abbiamo ricevuto la tua richiesta.","Check your inbox for a confirmation from la@lawrenceadjah.com. Lawrence will follow up about one-on-one coaching.":"Controlla la tua casella di posta: troverai una conferma da la@lawrenceadjah.com. Lawrence ti ricontatterà per il coaching individuale.","We received your intake.":"Abbiamo ricevuto il tuo questionario.","You said you are not ready to commit yet. Check your inbox for the Introduction and a follow-up from Lawrence.":"Hai detto che non te la senti ancora di impegnarti. Controlla la tua casella di posta: troverai l’Introduzione e un messaggio di seguito da Lawrence.","Submit intake":"Invia il questionario","Your commitment":"Il tuo impegno","One decision, and it is yours.":"Una sola decisione, ed è tua.","What are you here for?":"Perché sei qui?","Strength to Strength Challenge (Fall 2026 – Winter 2027)":"Sfida Strength to Strength (Autunno 2026 – Inverno 2027)","Strength to Strength Challenge (Fall 2026 – Winter 2027) and one-on-one coaching":"Sfida Strength to Strength (Autunno 2026 – Inverno 2027) e coaching individuale","One-on-one coaching":"Coaching individuale","Are you willing to commit to your group and to the expectations over these next 7 weeks?":"Sei disponibile a impegnarti con il tuo gruppo e con le aspettative per le prossime 7 settimane?","I am willing":"Sono disponibile","No, I'm not ready yet":"No, non me la sento ancora","Which live gathering time do you prefer?":"Quale orario preferisci per l’incontro dal vivo?","These Monday times are preferences, not guaranteed options. We will do our best to accommodate yours and confirm the gathering time once groups are set. Your group of five keeps each other accountable in between.":"Questi orari del lunedì sono preferenze, non opzioni garantite. Faremo del nostro meglio per venirti incontro e confermeremo l’orario dell’incontro quando i gruppi saranno formati. Tra un incontro e l’altro, nel tuo gruppo di cinque vi tenete responsabili a vicenda.","Monday, 7:30 a.m. Eastern":"Lunedì, ore 7:30 (ora orientale USA, ET)","Monday, 8:30 a.m. Eastern":"Lunedì, ore 8:30 (ora orientale USA, ET)","Monday, 9:00 p.m. Eastern":"Lunedì, ore 21:00 (ora orientale USA, ET)","Any of these works for me":"Vanno bene tutti","Contact information":"Dati di contatto","First name":"Nome","Last name":"Cognome","Email":"Email","Phone number":"Numero di telefono","Birth date":"Data di nascita","Life stage":"Fase di vita","Single (no children)":"Single (senza figli)","Married (no children)":"Matrimonio (senza figli)","Married (with children)":"Matrimonio (con figli)","Single (with children)":"Single (con figli)","Engaged (no children)":"Fidanzamento (senza figli)","Engaged (with children)":"Fidanzamento (con figli)","Address":"Indirizzo","Start typing your street address and select a suggestion. You can also type the full address yourself.":"Comincia a scrivere il tuo indirizzo e scegli un suggerimento. Puoi anche scrivere tu l’indirizzo completo.","Focus":"Focus","Where are you seeking the most guidance?":"In quale ambito cerchi più guida?","Spiritual — my relationship with God":"Spirituale — la mia relazione con Dio","Familial — my relationship with family and friends":"Familiare — la mia relazione con la famiglia e gli amici","Physical — my relationship with my body":"Fisico — la mia relazione con il mio corpo","Psychological — my relationship with my mind and emotions":"Psicologico — la mia relazione con la mia mente e le mie emozioni","Personal — my relationship with work and calling":"Personale — la mia relazione con il lavoro e la vocazione","What specific outcome or transformation are you seeking to achieve during this challenge? How would you measurably define success?":"Quale risultato o trasformazione specifica cerchi di raggiungere durante questa sfida? Come definiresti il successo in modo misurabile?","Spiritual intake":"Questionario spirituale","Describe where you sense you are in your faith journey":"Descrivi a che punto senti di essere nel tuo cammino di fede","Exploring — curious yet uncommitted":"In esplorazione — curiosità, ancora senza un impegno","Committed and nascent — less than 3 years in the faith":"Impegno agli inizi — meno di 3 anni nella fede","Committed yet disconnected — have drifted from faithful practice":"Impegno, ma con distacco — la pratica fedele si è allentata","Committed yet lacking intention and accountability":"Impegno, ma mancano intenzionalità e responsabilità reciproca","Committed, maturing and intentional":"Impegno intenzionale e in maturazione","None of the above":"Nessuna delle precedenti","Have you ever been baptized?":"Hai mai ricevuto il battesimo?","Yes, as an adult (18+) and I remember the place and year":"Sì, in età adulta (18+), e ricordo il luogo e l’anno","Yes, before I was 18 and I remember the place and year":"Sì, prima dei 18 anni, e ricordo il luogo e l’anno","I believe I did but I'm not 100% sure":"Credo di sì, ma non ne ho la certezza al 100%","Not yet, and I'm curious to learn more":"Non ancora, e ho curiosità di saperne di più","How often do you talk to God?":"Quanto spesso parli con Dio?","Rarely, if ever":"Raramente, o mai","Consistently throughout the day, every day":"Con costanza durante la giornata, ogni giorno","Have you ever shared your testimony, or God story, with anyone?":"Hai mai condiviso con qualcuno la tua testimonianza, la tua storia con Dio?","When and why you recognised your need for God, and what led to a lifelong commitment.":"Quando e perché hai riconosciuto il tuo bisogno di Dio, e che cosa ti ha portato a un impegno per tutta la vita.","Yes":"Sì","No":"No","Are you currently part of a faith community?":"Fai parte oggi di una comunità di fede?","Teaching, prayer, accountability and community.":"Insegnamento, preghiera, responsabilità reciproca e comunità.","Not at this time":"Al momento no","Describe your level of understanding of the Bible":"Descrivi il tuo livello di comprensione della Bibbia","Exploring — have not begun study":"In esplorazione — studio non ancora cominciato","Preliminary — read under 50%, familiar with some verses, books and stories":"Preliminare — letta per meno del 50%, familiarità con alcuni versetti, libri e storie","Growing yet nascent — read over 50%, know what the gospel is":"In crescita ma agli inizi — letta per più del 50%, so che cos’è il vangelo","Strong foundational — read all of it, know the gospel and how to read and interpret scripture":"Basi solide — letta tutta, conosco il vangelo e so come leggere e interpretare la Scrittura","Describe where you sense you are around biblical generosity and stewardship":"Descrivi a che punto senti di essere quanto a generosità e amministrazione secondo la Bibbia","Preliminary giver — occasionally volunteer time, no financial contributions":"Agli inizi nel dare — a volte offro tempo come volontariato, nessun contributo economico","Emerging giver — periodic giving, with a desire for greater consistency, capacity and faith":"In crescita nel dare — offerte periodiche, con il desiderio di più costanza, capacità e fede","Intentional, cheerful giver — budgeted monthly or more":"Dare intenzionale e gioioso — in bilancio ogni mese o più spesso","Are you currently in counseling or therapy?":"Stai seguendo oggi un percorso di counseling o di terapia?","Yes — faith-based, more than a year":"Sì — di ispirazione cristiana, da più di un anno","Yes — faith-based, less than a year":"Sì — di ispirazione cristiana, da meno di un anno","Yes — non-faith-based, more than a year":"Sì — laico, da più di un anno","Yes — non-faith-based, less than a year":"Sì — laico, da meno di un anno","Not at this time, but I have in the past":"Al momento no, ma l’ho fatto in passato","Not at this time, and never have":"Al momento no, e mai prima d’ora","Are you aware of your spiritual gifts?":"Conosci i tuoi doni spirituali?","Yes — I've done a formal assessment, or it has been shared with me in community":"Sì — ho fatto una valutazione formale, oppure mi sono stati indicati in comunità","Not really":"Non proprio","Physical intake":"Questionario fisico","Health & lifestyle":"Salute e stile di vita","Have you had a physical within the last 12 months?":"Hai fatto una visita medica generale negli ultimi 12 mesi?","Do you have a gym membership?":"Hai un abbonamento in palestra?","Do you take any prescription medication for a current health condition?":"Prendi farmaci su prescrizione per una condizione di salute attuale?","Are you using any additional vitamins or supplements?":"Usi altre vitamine o integratori?","Do you drink alcohol?":"Bevi alcolici?","How often do you currently lift per week, on average?":"Quante volte a settimana sollevi pesi oggi, in media?","Never":"Mai","Less than 3× per week":"Meno di 3 volte a settimana","3× per week":"3 volte a settimana","More than 3× per week":"Più di 3 volte a settimana","How often do you currently run or do cardio per week, on average?":"Quante volte a settimana corri o fai cardio oggi, in media?","How healthy do you eat?":"Quanto è sana la tua alimentazione?","Not healthy at all":"Per niente sana","Extremely clean and healthy":"Estremamente pulita e sana","Relational intake":"Questionario relazionale","Are there interpersonal challenges with a significant other, family, friends or colleagues that you are actively looking to work through this season?":"Ci sono difficoltà interpersonali con il partner, la famiglia, gli amici o i colleghi che vuoi affrontare attivamente in questa stagione?","Not currently":"Al momento no","How often do you socialise with friends in person?":"Quanto spesso vedi gli amici di persona?","1× per week":"1 volta a settimana","2× per month":"2 volte al mese","1× per month":"1 volta al mese","It's rare":"Di rado","How many close friendships do you currently have and actively maintain?":"Quante amicizie strette hai oggi e coltivi attivamente?","None":"Nessuna","3 or more":"3 o più","How many older personal mentors do you have and actively keep in touch with?":"Quanti mentori personali più grandi di te hai, con cui ti tieni attivamente in contatto?","How many friends do you have who will show up for you, no questions asked?":"Quanti amici hai che ci sono per te, senza fare domande?","If you call and ask them to show, they show.":"Se chiami e chiedi loro di venire, vengono.","How many groups are you part of that meet in person or virtually at least bi-weekly, and account for you when you don't show?":"Di quanti gruppi fai parte che si incontrano di persona o online almeno ogni due settimane, e che si accorgono di te quando manchi?","Your current occupation":"La tua occupazione attuale","Before you submit":"Prima di inviare","Why is right now the right time for you?":"Perché proprio adesso è il momento giusto per te?","You can read the Introduction before submitting or right after in your welcome email.":"Puoi leggere l’Introduzione prima di inviare, oppure subito dopo nella tua email di benvenuto.","How did you hear about the challenge?":"Come hai saputo della sfida?","Personal referral":"Passaparola","Threads":"Threads","Instagram":"Instagram","LinkedIn":"LinkedIn","Website":"Sito web","Other":"Altro","Type your full name as your signature":"Scrivi il tuo nome completo come firma"};</script>
+</head>
+<body>
+<header class="s2s-header">
+  <div class="wrap">
+    <a class="s2s-brand" href="/it/s2s"><img src="/assets/s2s/s2s-mark-black.svg" alt=""><span>Strength to Strength</span></a>
+    <nav class="s2s-nav" aria-label="Sfida">
+      <a href="/it/s2s#outcomes">Risultati attesi</a>
+      <a href="/it/s2s#expectations">Aspettative</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="s tight">
+  <div class="wrap form-shell">
+    <p class="eyebrow">La Sfida Strength to Strength · Questionario</p>
+    <h1 class="display" style="font-size:clamp(44px,7vw,80px)">Prima di cominciare</h1>
+    <p class="lede" style="margin-top:20px">Circa cinque minuti. Ci dice da dove parti. Dopo l’invio, l’estratto del libro e i tuoi prossimi passi arrivano direttamente nella tua casella di posta.</p>
+    <div class="body" style="margin-top:28px"><p><strong>Risultati attesi. Più forte. In modo misurabile.</strong></p><ul><li><strong>Più forte spiritualmente:</strong> una vita di preghiera più onesta e costante, un digiuno che trasforma, una vittoria misurabile sulle questioni della carne e almeno una nuova promessa di Dio tratta dalla Scrittura, riposta nel tuo cuore.</li><li><strong>Più forte nelle relazioni:</strong> almeno una persona nuova che ti conosce e investe nella tua vita.</li><li><strong>Più forte fisicamente:</strong> più salute e più forza, secondo misure tangibili.</li></ul><p><strong>Input attesi.</strong> Preghiera e Scrittura ogni giorno, preghiera dal vivo e responsabilità reciproca ogni settimana in iToro, digiuno del lunedì, camminate e pesi con regolarità, e le 5C nel tuo gruppo di cinque. Prima di cominciare, <a href="/it/s2s#expectations" target="_blank" rel="noopener">leggi tutte le aspettative</a> e i <a href="/it/s2s#outcomes" target="_blank" rel="noopener">risultati attesi</a>.</p><p><a href="/assets/s2s/it/strength-to-strength-introduction.pdf" target="_blank" rel="noopener">Leggi l’Introduzione (PDF)</a> adesso, oppure nell’email di benvenuto dopo l’invio.</p></div>
+    <hr class="fade-rule" style="margin:36px 0 44px">
+
+    <div id="success" class="success" hidden>
+      <img src="/assets/s2s/s2s-mark-black.svg" alt="">
+      <h2 class="display" style="font-size:clamp(36px,6vw,64px)">Ci sei.</h2>
+      <p class="lede" style="margin:18px auto 0;max-width:30em">Controlla la tua casella di posta. Il tuo estratto, il tuo hub e i tuoi prossimi due passi stanno arrivando da <strong>la@lawrenceadjah.com</strong>. Se tra qualche minuto non c’è, guarda nella cartella spam e segnala il mittente come sicuro.</p>
+      <p>Scarica iToro, registrati con la stessa email e completa il tuo profilo. Ti manderemo per email il link di adesione al tuo gruppo quando la community sarà pronta. Preghiere, responsabilità reciproca e check-in avvengono lì.</p>
+      <p style="margin-top:28px"><a class="btn" href="https://itoro-app.com/get" rel="noopener">Scarica iToro ora</a></p>
+    </div>
+
+    <template id="expectations-tpl"><div class="body"><p><strong>Forza spirituale.</strong> Prega ogni giorno e, una volta a settimana, dal vivo con il tuo gruppo. Una richiesta di preghiera a settimana, come minimo; prega per tutti entro 24 ore. Digiuna ogni lunedì e il primo venerdì (dall’alba alle 15:00 o alle 18:00; ultimo lunedì, 24 ore). Un passo della Scrittura da meditare e un capitolo della Bibbia al giorno.</p><p><strong>Forza fisica.</strong> Cammina almeno quindici minuti, cinque mattine a settimana. Solleva pesi tre giorni. Alimentazione 80/20, cibi naturali, un gallone (circa 3,8 litri) di acqua al giorno.</p><p><strong>Forza relazionale.</strong> Le 5C: Impegno, Connessione, Comunicazione, Crisi, Celebrazione. Se qualcuno nel tuo gruppo condivide una crisi o una vittoria, chiami entro 24 ore.</p><p class="small" style="margin:0">Tutte le aspettative sono nella <a href="/it/s2s#expectations" target="_blank" rel="noopener">pagina della Sfida</a> e nell’estratto che riceverai.</p></div></template>
+
+    <form id="intake" novalidate>
+      <div id="msg" class="form-msg" role="alert"></div>
+      <div class="field" id="lang-field"><label for="f-lang">Lingua delle tue email e dei tuoi materiali</label><p class="hint">Il benvenuto, l’Introduzione, le guide e le email settimanali ti arrivano in questa lingua.</p><select id="f-lang" name="lang"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="it">Italiano</option><option value="pt">Português</option></select></div>
+      <div id="fields"></div>
+      <label class="hp" aria-hidden="true">Sito web <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+      <p class="small" style="margin:0 0 20px">Con l’invio accetti di ricevere un’email di seguito da Lawrence E. Adjah e, se ti unisci alla Sfida, le sue email settimanali. Rispondi «unsubscribe» in qualsiasi momento. Si tratta di consulenza spirituale e coaching, non di psicoterapia abilitata né di trattamento per la salute mentale.</p>
+      <button class="btn solid" type="submit" id="submit">Invia il questionario</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="s2s-footer">
+  <div class="wrap">
+    <a href="/it/s2s"><img src="/assets/s2s/s2s-mark-white.svg" alt="Strength to Strength"></a>
+    <div>Copyright © 2026 Lawrence E. Adjah, MBA, M.Ed., M.Div. Tutti i diritti riservati. · <a href="/">lawrenceadjah.com</a></div>
+  </div>
+</footer>
+
+<script src="/assets/s2s/intake-fields.js"></script>
+<script>
+/* The questions live in /assets/s2s/intake-fields.js. Answers are always submitted in English;
+   T() only changes what the person reads. */
+var T=window.s2sT||function(s){return s;};
+var FIELDS=S2S_FIELDS;
+var EXPECTATIONS_HTML=document.getElementById("expectations-tpl").innerHTML;
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function render(){
+  var out=[], open=false;
+  FIELDS.forEach(function(f){
+    if(f.type==="section"){ if(open) out.push("</fieldset>"); open=true;
+      out.push('<fieldset><legend class="sec">'+esc(T(f.label))+'</legend>'+(f.note?'<p class="sec-note">'+esc(T(f.note))+'</p>':'<p class="sec-note"></p>')); return; }
+    var req=f.required?'<span class="req" aria-hidden="true">*</span>':'';
+    var hint=f.hint?'<p class="hint">'+esc(T(f.hint))+'</p>':'';
+    var h='<div class="field" data-id="'+f.id+'">';
+    if(f.type==="text"||f.type==="email"||f.type==="tel"||f.type==="date"){
+      h+='<label for="f-'+f.id+'">'+esc(T(f.label))+req+'</label>'+hint+'<input type="'+f.type+'" id="f-'+f.id+'" name="'+f.id+'"'+(f.autocomplete?' autocomplete="'+f.autocomplete+'"':'')+(f.required?' required':'')+'>';
+    } else if(f.type==="signature"){
+      h+='<label for="f-'+f.id+'">'+esc(T(f.label))+req+'</label>'+hint+'<input type="text" id="f-'+f.id+'" name="'+f.id+'" autocomplete="name" required>';
+    } else if(f.type==="textarea"){
+      h+='<label for="f-'+f.id+'">'+esc(T(f.label))+req+'</label>'+hint+'<textarea id="f-'+f.id+'" name="'+f.id+'"'+(f.required?' required':'')+'></textarea>';
+    } else if(f.type==="select"){
+      h+='<label for="f-'+f.id+'">'+esc(T(f.label))+req+'</label>'+hint+'<select id="f-'+f.id+'" name="'+f.id+'"'+(f.required?' required':'')+'><option value="">'+esc(T("Choose one"))+'</option>'+f.options.map(function(o){return '<option value="'+esc(o)+'">'+esc(T(o))+'</option>';}).join("")+'</select>';
+    } else if(f.type==="radio"){
+      h+='<p class="lbl">'+esc(T(f.label))+req+'</p>'+hint+'<div class="choices" role="radiogroup">'+f.options.map(function(o,i){return '<label><input type="radio" name="'+f.id+'" value="'+esc(o)+'"'+(f.required&&i===0?' required':'')+'> '+esc(T(o))+'</label>';}).join("")+'</div>';
+      if(f.expand) h+='<details class="expand"><summary>'+esc(T("See the expectations"))+'</summary>'+EXPECTATIONS_HTML+'</details>';
+    } else if(f.type==="scale"){
+      var s=''; for(var i=f.min;i<=f.max;i++){ s+='<label><input type="radio" name="'+f.id+'" value="'+i+'"'+(f.required&&i===f.min?' required':'')+'>'+i+'</label>'; }
+      h+='<p class="lbl">'+esc(T(f.label))+req+'</p>'+hint+'<div class="scale" role="radiogroup">'+s+'</div><div class="scale-ends"><span>'+esc(T(f.minLabel))+'</span><span>'+esc(T(f.maxLabel))+'</span></div>';
+    } else if(f.type==="matrix"){
+      h+='<p class="lbl">'+esc(T(f.label))+req+'</p>'+hint+'<div class="matrix">'+f.rows.map(function(r,i){return '<div class="row"><span>'+esc(T(r))+'</span><div class="choices">'+f.options.map(function(o,j){return '<label><input type="radio" name="'+f.id+'.'+i+'" value="'+esc(o)+'"'+(j===0?' required':'')+'> '+esc(T(o))+'</label>';}).join("")+'</div></div>';}).join("")+'</div>';
+    } else if(f.type==="address"){
+      h+='<label for="f-address">'+esc(T(f.label))+req+'</label>'+hint+'<div id="address-host"><textarea id="f-address" name="address" required aria-autocomplete="list" aria-controls="address-suggestions" aria-expanded="false" placeholder="'+esc(T("Street, city, state and postal code"))+'"></textarea><div id="address-suggestions" role="listbox" hidden></div></div>'+
+         '<input type="hidden" name="addressStreet"><input type="hidden" name="addressCity"><input type="hidden" name="addressState"><input type="hidden" name="addressPostal"><input type="hidden" name="addressCountry"><input type="hidden" name="addressPlaceId">';
+    }
+    h+='</div>'; out.push(h);
+  });
+  if(open) out.push("</fieldset>");
+  document.getElementById("fields").innerHTML=out.join("");
+}
+render();
+document.getElementById("f-lang").value=window.s2sLang||"en";
+
+/* Places API (New) suggestions. The editable address always remains usable. */
+(function(){
+  var endpoint=(document.querySelector('meta[name="s2s-places-endpoint"]')||{}).content;
+  var field=document.getElementById("f-address"), list=document.getElementById("address-suggestions");
+  if(!endpoint||!field||!list) return;
+  var session=crypto.randomUUID(), sequence=0, timer=0, unavailable=false, selected=false;
+  function hidden(name,value){ var el=document.querySelector('input[name="'+name+'"]'); if(el) el.value=value||""; }
+  function clearDetails(){ ["addressStreet","addressCity","addressState","addressPostal","addressCountry","addressPlaceId"].forEach(function(name){ hidden(name,""); }); }
+  function close(){ list.hidden=true; list.replaceChildren(); field.setAttribute("aria-expanded","false"); }
+  async function choose(item){
+    sequence++; clearTimeout(timer); close(); selected=true;
+    field.value=item.description; hidden("addressPlaceId",item.placeId);
+    try{
+      var response=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"details",placeId:item.placeId,sessionToken:session})});
+      if(!response.ok) return;
+      var data=await response.json();
+      field.value=data.formattedAddress||item.description;
+      hidden("addressPlaceId",data.placeId||item.placeId);
+      var components={}; (data.addressComponents||[]).forEach(function(part){ (part.types||[]).forEach(function(type){ components[type]=part.longText||part.shortText||""; }); });
+      hidden("addressStreet",[components.street_number,components.route].filter(Boolean).join(" "));
+      hidden("addressCity",components.locality||components.sublocality||components.postal_town||"");
+      hidden("addressState",components.administrative_area_level_1||"");
+      hidden("addressPostal",components.postal_code||"");
+      hidden("addressCountry",components.country||"");
+    }catch(_){} // The selected address text remains editable if details fail.
+  }
+  async function search(value,requestNumber){
+    try{
+      var response=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"autocomplete",input:value,sessionToken:session})});
+      if(!response.ok){ if(response.status===503) unavailable=true; close(); return; }
+      var data=await response.json();
+      if(requestNumber!==sequence||field.value.trim()!==value) return;
+      close();
+      (data.suggestions||[]).forEach(function(item){
+        var button=document.createElement("button"); button.type="button"; button.setAttribute("role","option");
+        button.textContent=item.description; button.addEventListener("click",function(){ choose(item); }); list.appendChild(button);
+      });
+      if(list.childElementCount){
+        var credit=document.createElement("div"); credit.className="address-attribution"; credit.setAttribute("translate","no"); credit.textContent="Google Maps"; list.appendChild(credit);
+        list.hidden=false; field.setAttribute("aria-expanded","true");
+      }
+    }catch(_){ close(); }
+  }
+  field.addEventListener("input",function(){
+    if(selected){ session=crypto.randomUUID(); selected=false; }
+    clearDetails(); close(); clearTimeout(timer); sequence++;
+    var value=field.value.trim(), current=sequence;
+    if(!unavailable&&value.length>=4) timer=setTimeout(function(){ search(value,current); },350);
+  });
+  field.addEventListener("keydown",function(event){
+    if(event.key==="Escape") close();
+    if(event.key==="ArrowDown"&&!list.hidden){ var first=list.querySelector("button"); if(first){ event.preventDefault(); first.focus(); } }
+  });
+  list.addEventListener("keydown",function(event){
+    var buttons=Array.from(list.querySelectorAll("button")), index=buttons.indexOf(document.activeElement);
+    if(event.key==="Escape"){ close(); field.focus(); }
+    if(event.key==="ArrowDown"&&index<buttons.length-1){ event.preventDefault(); buttons[index+1].focus(); }
+    if(event.key==="ArrowUp"){ event.preventDefault(); if(index>0) buttons[index-1].focus(); else field.focus(); }
+  });
+  document.addEventListener("click",function(event){ if(!document.getElementById("address-host").contains(event.target)) close(); });
+})();
+
+/* Coaching-only visitors do not need a group commitment or gathering preference. */
+(function(){
+  var choice=document.getElementById("f-commitmentChoice");
+  function sync(){
+    var coachingOnly=choice.value==="One-on-one coaching";
+    ["commitment","preferredTime"].forEach(function(id){
+      var row=document.querySelector('[data-id="'+id+'"]');
+      row.hidden=coachingOnly;
+      row.querySelectorAll("input,select,textarea").forEach(function(input){
+        input.disabled=coachingOnly;
+        if(coachingOnly) input.required=false;
+        else if(id==="preferredTime" || (id==="commitment" && input.value==="I am willing")) input.required=true;
+      });
+    });
+  }
+  choice.addEventListener("change",sync); sync();
+})();
+
+/* Submit */
+(function(){
+  var form=document.getElementById("intake"), msg=document.getElementById("msg"), btn=document.getElementById("submit");
+  var endpoint=(document.querySelector('meta[name="s2s-intake-endpoint"]')||{}).content;
+  function show(kind,text){ msg.className="form-msg "+kind; msg.textContent=text; if(kind==="err"){ msg.scrollIntoView({behavior:"smooth",block:"center"}); } }
+  form.addEventListener("submit", async function(e){
+    e.preventDefault();
+    var bad=form.querySelector(":invalid");
+    if(bad){ form.reportValidity(); var f=bad.closest(".field"); if(f) f.scrollIntoView({behavior:"smooth",block:"center"}); return; }
+    var fd=new FormData(form), values={}, signature="", website="", lang="en";
+    fd.forEach(function(v,k){ if(k==="signature") signature=String(v); else if(k==="website") website=String(v); else if(k==="lang") lang=String(v); else values[k]=String(v); });
+    if(!values.address){ show("err",T("Please enter your address.")); return; }
+    btn.disabled=true; btn.textContent=T("Sending…"); msg.className="form-msg";
+    try{
+      var r=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({values:values,signature:signature,website:website,lang:lang})});
+      var data={}; try{ data=await r.json(); }catch(_){}
+      if(!r.ok||data.error){ throw new Error(data.error||(T("Something went wrong. Please try again, or email la@lawrenceadjah.com.")+" ("+r.status+")")); }
+      form.hidden=true; var success=document.getElementById("success"); success.hidden=false;
+      if(data.challengeRequested===false){ success.querySelector("h2").textContent=T("We received your inquiry."); success.querySelector(".lede").textContent=T("Check your inbox for a confirmation from la@lawrenceadjah.com. Lawrence will follow up about one-on-one coaching."); success.querySelector("a.btn").parentElement.hidden=true; }
+      else if(data.willing===false){ success.querySelector("h2").textContent=T("We received your intake."); success.querySelector(".lede").textContent=T("You said you are not ready to commit yet. Check your inbox for the Introduction and a follow-up from Lawrence."); success.querySelector("a.btn").parentElement.hidden=true; }
+      window.scrollTo({top:0,behavior:"smooth"});
+    }catch(err){
+      show("err", err.message||T("Something went wrong. Please try again, or email la@lawrenceadjah.com."));
+      btn.disabled=false; btn.textContent=T("Submit intake");
+    }
+  });
+})();
+</script>
+</body>
+</html>

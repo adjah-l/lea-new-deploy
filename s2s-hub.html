@@ -6,6 +6,12 @@
 <title>Your hub — The Strength to Strength Challenge</title>
 <meta name="description" content="Everything you need for the Strength to Strength Challenge, in one place.">
 <link rel="canonical" href="https://lawrenceadjah.com/s2s/hub">
+<link rel="alternate" hreflang="x-default" href="https://lawrenceadjah.com/s2s/hub">
+<link rel="alternate" hreflang="en" href="https://lawrenceadjah.com/s2s/hub">
+<link rel="alternate" hreflang="es" href="https://lawrenceadjah.com/es/s2s/hub">
+<link rel="alternate" hreflang="fr" href="https://lawrenceadjah.com/fr/s2s/hub">
+<link rel="alternate" hreflang="it" href="https://lawrenceadjah.com/it/s2s/hub">
+<link rel="alternate" hreflang="pt-BR" href="https://lawrenceadjah.com/pt/s2s/hub">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/jpeg" href="/favicon.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,6 +20,7 @@
 <link rel="stylesheet" href="/assets/s2s/s2s.css">
 <!-- Fill in once the cohort's iToro community exists: https://itoro-app.com/join/<code> -->
 <meta name="s2s-itoro-join" content="">
+<script src="/assets/s2s/lang.js"></script>
 </head>
 <body>
 <header class="s2s-header">
@@ -184,7 +191,7 @@
 <script>
 (function(){
   var join=(document.querySelector('meta[name="s2s-itoro-join"]')||{}).content;
-  if(join){ var j=document.getElementById("join-link"); j.href=join; j.style.display=""; document.getElementById("join-note").textContent="Use the same email you used for the intake."; }
+  if(join){ var j=document.getElementById("join-link"); j.href=join; j.style.display=""; document.getElementById("join-note").textContent=(window.s2sT||function(s){return s;})("Use the same email you used for the intake."); }
   if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});}else{document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in');});}
 })();
 </script>

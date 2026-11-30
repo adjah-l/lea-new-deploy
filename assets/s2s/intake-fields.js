@@ -1,0 +1,65 @@
+/* The questions mirror prisma/s2s-intake-fields.ts in the counseling app (slug s2s-intake).
+   The server validates against its own copy, so keep the two in step. */
+var S2S_COHORT = "Fall 2026 – Winter 2027";
+var S2S_FIELDS = [
+  { id:"sec-commitment-intro", type:"section", label:"Your commitment", note:"One decision, and it is yours." },
+  { id:"commitmentChoice", label:"What are you here for?", type:"select", required:true,
+    options:["Strength to Strength Challenge ("+S2S_COHORT+")","Strength to Strength Challenge ("+S2S_COHORT+") and one-on-one coaching","One-on-one coaching"] },
+  { id:"commitment", label:"Are you willing to commit to your group and to the expectations over these next 7 weeks?", type:"radio", required:true,
+    options:["I am willing","No, I'm not ready yet"], expand:true },
+  { id:"preferredTime", label:"Which live gathering time do you prefer?", type:"select", required:true,
+    options:["Monday, 7:30 a.m. Eastern","Monday, 8:30 a.m. Eastern","Monday, 9:00 p.m. Eastern","Any of these works for me"],
+    hint:"These Monday times are preferences, not guaranteed options. We will do our best to accommodate yours and confirm the gathering time once groups are set. Your group of five keeps each other accountable in between." },
+
+  { id:"sec-contact", type:"section", label:"Contact information" },
+  { id:"firstName", label:"First name", type:"text", required:true, autocomplete:"given-name" },
+  { id:"lastName", label:"Last name", type:"text", required:true, autocomplete:"family-name" },
+  { id:"email", label:"Email", type:"email", required:true, autocomplete:"email" },
+  { id:"phone", label:"Phone number", type:"tel", required:true, autocomplete:"tel" },
+  { id:"dateOfBirth", label:"Birth date", type:"date", required:true },
+  { id:"lifeStage", label:"Life stage", type:"select", required:true,
+    options:["Single (no children)","Married (no children)","Married (with children)","Single (with children)","Engaged (no children)","Engaged (with children)"] },
+  { id:"address", label:"Address", type:"address", required:true, hint:"Start typing your street address and select a suggestion. You can also type the full address yourself." },
+
+  { id:"sec-focus", type:"section", label:"Focus" },
+  { id:"guidanceArea", label:"Where are you seeking the most guidance?", type:"select", required:true,
+    options:["Spiritual — my relationship with God","Familial — my relationship with family and friends","Physical — my relationship with my body","Psychological — my relationship with my mind and emotions","Personal — my relationship with work and calling"] },
+  { id:"outcome", label:"What specific outcome or transformation are you seeking to achieve during this challenge? How would you measurably define success?", type:"textarea" },
+
+  { id:"sec-spiritual", type:"section", label:"Spiritual intake" },
+  { id:"faithJourney", label:"Describe where you sense you are in your faith journey", type:"select", required:true,
+    options:["Exploring — curious yet uncommitted","Committed and nascent — less than 3 years in the faith","Committed yet disconnected — have drifted from faithful practice","Committed yet lacking intention and accountability","Committed, maturing and intentional","None of the above"] },
+  { id:"baptized", label:"Have you ever been baptized?", type:"select", required:true,
+    options:["Yes, as an adult (18+) and I remember the place and year","Yes, before I was 18 and I remember the place and year","I believe I did but I'm not 100% sure","Not yet, and I'm curious to learn more"] },
+  { id:"prayerFrequency", label:"How often do you talk to God?", type:"scale", required:true, min:1, max:10, minLabel:"Rarely, if ever", maxLabel:"Consistently throughout the day, every day" },
+  { id:"testimony", label:"Have you ever shared your testimony, or God story, with anyone?", type:"radio", required:true, options:["Yes","No"], hint:"When and why you recognised your need for God, and what led to a lifelong commitment." },
+  { id:"faithCommunity", label:"Are you currently part of a faith community?", type:"select", required:true, options:["Yes","Not at this time"], hint:"Teaching, prayer, accountability and community." },
+  { id:"bibleUnderstanding", label:"Describe your level of understanding of the Bible", type:"select", required:true,
+    options:["Exploring — have not begun study","Preliminary — read under 50%, familiar with some verses, books and stories","Growing yet nascent — read over 50%, know what the gospel is","Strong foundational — read all of it, know the gospel and how to read and interpret scripture"] },
+  { id:"generosity", label:"Describe where you sense you are around biblical generosity and stewardship", type:"select", required:true,
+    options:["Preliminary giver — occasionally volunteer time, no financial contributions","Emerging giver — periodic giving, with a desire for greater consistency, capacity and faith","Intentional, cheerful giver — budgeted monthly or more","None of the above"] },
+  { id:"counseling", label:"Are you currently in counseling or therapy?", type:"select", required:true,
+    options:["Yes — faith-based, more than a year","Yes — faith-based, less than a year","Yes — non-faith-based, more than a year","Yes — non-faith-based, less than a year","Not at this time, but I have in the past","Not at this time, and never have"] },
+  { id:"spiritualGifts", label:"Are you aware of your spiritual gifts?", type:"select", required:true, options:["Yes — I've done a formal assessment, or it has been shared with me in community","Not really"] },
+
+  { id:"sec-physical", type:"section", label:"Physical intake" },
+  { id:"health", label:"Health & lifestyle", type:"matrix", required:true, options:["Yes","No"],
+    rows:["Have you had a physical within the last 12 months?","Do you have a gym membership?","Do you take any prescription medication for a current health condition?","Are you using any additional vitamins or supplements?","Do you drink alcohol?"] },
+  { id:"lifting", label:"How often do you currently lift per week, on average?", type:"radio", required:true, options:["Never","Less than 3× per week","3× per week","More than 3× per week"] },
+  { id:"cardio", label:"How often do you currently run or do cardio per week, on average?", type:"radio", required:true, options:["Never","Less than 3× per week","3× per week","More than 3× per week"] },
+  { id:"nutrition", label:"How healthy do you eat?", type:"scale", required:true, min:1, max:10, minLabel:"Not healthy at all", maxLabel:"Extremely clean and healthy" },
+
+  { id:"sec-relational", type:"section", label:"Relational intake" },
+  { id:"relationshipChallenges", label:"Are there interpersonal challenges with a significant other, family, friends or colleagues that you are actively looking to work through this season?", type:"radio", required:true, options:["Yes","Not currently"] },
+  { id:"socialize", label:"How often do you socialise with friends in person?", type:"select", required:true, options:["1× per week","2× per month","1× per month","It's rare"] },
+  { id:"closeFriends", label:"How many close friendships do you currently have and actively maintain?", type:"select", required:true, options:["None","1","2","3 or more"] },
+  { id:"mentors", label:"How many older personal mentors do you have and actively keep in touch with?", type:"select", required:true, options:["None","1","2","3 or more"] },
+  { id:"showUpFriends", label:"How many friends do you have who will show up for you, no questions asked?", type:"select", required:true, options:["None","1","2","3 or more"], hint:"If you call and ask them to show, they show." },
+  { id:"groups", label:"How many groups are you part of that meet in person or virtually at least bi-weekly, and account for you when you don't show?", type:"select", required:true, options:["None","1","2"] },
+  { id:"occupation", label:"Your current occupation", type:"text" },
+
+  { id:"sec-close", type:"section", label:"Before you submit" },
+  { id:"timing", label:"Why is right now the right time for you?", type:"textarea", hint:"You can read the Introduction before submitting or right after in your welcome email." },
+  { id:"referral", label:"How did you hear about the challenge?", type:"select", required:true, options:["Personal referral","Threads","Instagram","LinkedIn","Website","Other"] },
+  { id:"signature", label:"Type your full name as your signature", type:"signature", required:true }
+];

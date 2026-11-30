@@ -25,7 +25,8 @@ def lastmod_of(path):
     return out or None
 
 def main():
-    files = sorted(glob.glob("*.html")) + sorted(glob.glob("articles/*.html"))
+    # es/, fr/, it/, pt/ hold the translated Strength to Strength pages (tools/s2s-i18n).
+    files = sorted(glob.glob("*.html")) + sorted(glob.glob("articles/*.html")) + sorted(glob.glob("[a-z][a-z]/*.html"))
     rows, problems = [], []
     for f in files:
         if os.path.basename(f) in SKIP or is_noindex(f):

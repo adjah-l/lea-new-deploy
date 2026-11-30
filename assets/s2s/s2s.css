@@ -375,3 +375,33 @@ a.guide:hover { background: var(--ink); color: var(--white); }
 .vs.one { margin-top: 22px; }
 .have { font-family: var(--label); font-size: 13.5px; color: var(--stone-dark); margin: 18px 0 0; max-width: 44em; }
 .about-guide .arule { border: 0; border-top: 1.25px solid var(--ink); margin: 0 0 28px; }
+
+/* language switch: in the header on wide screens, floating on phones */
+.s2s-lang { position: relative; margin-left: 16px; font-family: var(--label); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; }
+.s2s-lang summary { list-style: none; cursor: pointer; padding: 9px 13px; border: 1px solid var(--rule); border-radius: 999px; color: var(--stone-dark); background: #fff; white-space: nowrap; }
+.s2s-lang summary::-webkit-details-marker { display: none; }
+.s2s-lang summary::after { content: "▾"; margin-left: 7px; font-size: 10px; }
+.s2s-lang summary:hover, .s2s-lang[open] summary { color: var(--ink); border-color: var(--ink); }
+.s2s-lang-menu { position: absolute; right: 0; top: calc(100% + 8px); min-width: 170px; background: #fff; border: 1px solid var(--rule); box-shadow: 0 10px 24px #14110e22; z-index: 60; }
+.s2s-lang-menu a { display: block; padding: 12px 16px; text-decoration: none; color: var(--stone-dark); border-bottom: 1px solid var(--rule); }
+.s2s-lang-menu a:last-child { border-bottom: 0; }
+.s2s-lang-menu a:hover, .s2s-lang-menu a[aria-current] { color: var(--ink); background: var(--paper, #f3f1ec); }
+.s2s-header .wrap > .s2s-nav { margin-left: auto; }
+@media (min-width: 761px) {
+  .s2s-nav a, .s2s-brand span { white-space: nowrap; }
+  .s2s-brand { margin-right: 20px; }
+}
+/* room for the switch beside the section links */
+@media (min-width: 761px) {
+  .s2s-nav { gap: 18px; }
+  .s2s-nav a:not(.btn) { font-size: 11px; letter-spacing: 0.12em; }
+}
+/* translated labels run longer than the header holds: the intake button stays, the section links step aside */
+html:not([lang="en"]) .s2s-nav a:not(.btn) { display: none; }
+@media (max-width: 1120px) { .s2s-nav a:not(.btn) { display: none; } }
+@media (max-width: 760px) {
+  .s2s-lang { position: fixed; right: 14px; bottom: 14px; margin: 0; z-index: 60; }
+  .s2s-lang summary { box-shadow: 0 6px 18px #14110e2e; }
+  .s2s-lang-menu { top: auto; bottom: calc(100% + 8px); }
+}
+@media print { .s2s-lang { display: none; } }

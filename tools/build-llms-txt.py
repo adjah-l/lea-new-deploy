@@ -8,6 +8,9 @@ import glob, html, re, sys
 
 ORDER = ['index.html', 'about.html', 'books.html', 'the100marriagebook.html',
          'the-100-marriage-arranged.html', 'audiobook.html', 'speaking.html',
+         'speaking-dallas-loneliness-belonging.html',
+         'speaking-christian-relationships.html',
+         'speaking-social-infrastructure.html',
          'request.html', 'sermons.html', 'articles.html', 'projects.html',
          'partner.html', 'press.html', 'media.html']
 
@@ -58,7 +61,10 @@ L += ["", "## Related organizations", "",
       "— Detroit Free Press, 27 October 2023",
       "- [Building Bridges in the Divided States of America]"
       "(https://www.bushcenter.org/catalyst/profiles-in-pluralism/building-bridges-in-the-divided-states-of-america) "
-      "— George W. Bush Presidential Center", ""]
+      "— George W. Bush Presidential Center",
+      "- [Lawrence Adjah: The Minister, The Mentor, and The Movement Maker]"
+      "(https://theblackmancan.org/lawrence-adjah-the-minister-the-mentor-and-the-movement-maker/): "
+      "The Black Man Can, 11 April 2024", ""]
 
 open('llms.txt', 'w', encoding='utf-8').write("\n".join(L) + "\n")
 print(f"llms.txt written: {len(ORDER)} core pages, {len(glob.glob('articles/*.html'))} articles")

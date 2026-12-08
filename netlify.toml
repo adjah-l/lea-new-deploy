@@ -1,2 +1,15 @@
 [functions]
   included_files = ["assets/resources/interpreting-his-word.pdf"]
+
+# Legacy Squarespace export at the site root. Nothing in this repo links to it,
+# and a web search on 2026-12-08 did not find inbound links, so it is noindex
+# rather than a redirect. The file stays available at the old URL.
+[[headers]]
+  for = "/articles archive squarespace.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/articles%20archive%20squarespace.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex"

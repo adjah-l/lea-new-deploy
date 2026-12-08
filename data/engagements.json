@@ -1,0 +1,49 @@
+{
+  "engagements": [
+    {
+      "title": "NBPC 2027",
+      "role": "Spotlight Speaker",
+      "talk": "Raising Rooted Kids in a Disconnected Age",
+      "start": "2027-02-06T09:45:00-05:00",
+      "end": "2027-02-06T10:05:00-05:00",
+      "timezone": "America/New_York",
+      "displayDate": "Saturday, February 6, 2027",
+      "displayTime": "9:45\u00a0AM\u00a0ET (8:45\u00a0AM\u00a0CT)",
+      "duration": "15 minutes plus Q&A",
+      "format": "virtual",
+      "venue": "",
+      "city": "",
+      "officialUrl": "https://blackparentingconference.com/",
+      "slug": "nbpc-2027",
+      "speakerGraphic": "",
+      "session": "",
+      "organizer": "National Black Parenting Conference"
+    },
+    {
+      "title": "Collective Conversations: Setting Hope in Motion",
+      "role": "Workshop",
+      "talk": "Five People, Twelve Weeks: Mutual Care as Community Prevention",
+      "start": "2027-05-11T10:15:00-04:00",
+      "end": "2027-05-11T11:45:00-04:00",
+      "timezone": "America/New_York",
+      "displayDate": "Tuesday, May 11, 2027",
+      "displayTime": "10:15\u00a0to\u00a011:45\u00a0AM\u00a0ET (9:15\u00a0to\u00a010:45\u00a0AM\u00a0CT)",
+      "conferenceDates": "May 10 to 11, 2027",
+      "format": "in person",
+      "venue": "The Center Club",
+      "city": "Baltimore, MD",
+      "address": {
+        "streetAddress": "Legg Mason Building, 100 Light St #16",
+        "addressLocality": "Baltimore",
+        "addressRegion": "MD",
+        "postalCode": "21202",
+        "addressCountry": "US"
+      },
+      "officialUrl": "https://www.collectiveconversations.org/",
+      "slug": "collective-conversations-2027",
+      "speakerGraphic": "",
+      "session": "Concurrent Session D",
+      "organizer": "Change the Conversation and Springboard Community Services"
+    }
+  ]
+}

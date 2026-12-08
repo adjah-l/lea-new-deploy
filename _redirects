@@ -17,6 +17,8 @@
 /speaking/dallas-loneliness-belonging /speaking-dallas-loneliness-belonging.html       200
 /speaking/christian-relationships /speaking-christian-relationships.html               200
 /speaking/social-infrastructure  /speaking-social-infrastructure.html                  200
+/speaking/events/nbpc-2027       /speaking-events-nbpc-2027.html                       200
+/speaking/events/collective-conversations-2027 /speaking-events-collective-conversations-2027.html 200
 /request                         /request.html                                          200
 /partner                         /partner.html                                          200
 /articles                        /articles.html                                         200
@@ -63,6 +65,8 @@
 /speaking-dallas-loneliness-belonging.html /speaking/dallas-loneliness-belonging       301!
 /speaking-christian-relationships.html /speaking/christian-relationships               301!
 /speaking-social-infrastructure.html /speaking/social-infrastructure                   301!
+/speaking-events-nbpc-2027.html  /speaking/events/nbpc-2027                            301!
+/speaking-events-collective-conversations-2027.html /speaking/events/collective-conversations-2027 301!
 /request.html                    /request                                               301!
 /partner.html                    /partner                                               301!
 /articles.html                   /articles                                              301!

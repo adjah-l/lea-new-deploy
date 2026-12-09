@@ -18,6 +18,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Speaking engagements — Lawrence E. Adjah", "description": "Universities, churches, corporations and conferences. Signature talks on loneliness, belonging and building a life while building a career.", "url": "https://lawrenceadjah.com/speaking", "isPartOf": {"@id": "https://lawrenceadjah.com/#website"}, "about": {"@id": "https://lawrenceadjah.com/#person"}, "inLanguage": "en", "primaryImageOfPage": {"@type": "ImageObject", "url": "https://lawrenceadjah.com/assets/headshot.jpg"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lawrenceadjah.com/"}, {"@type": "ListItem", "position": 2, "name": "Speaking engagements", "item": "https://lawrenceadjah.com/speaking"}]}</script>
 <script src="./support.js"></script>
+<script src="/assets/engagements.js"></script>
 <noscript><style>x-dc{display:none!important}</style></noscript>
 <style>
   /* Runtime-independent fallback. Visible only when the enhancement layer is
@@ -57,6 +58,8 @@
       <li><a href="/speaking/dallas-loneliness-belonging">Dallas loneliness and belonging keynote</a></li>
       <li><a href="/speaking/christian-relationships">Christian relationships keynote</a></li>
       <li><a href="/speaking/social-infrastructure">Social infrastructure and community building</a></li>
+      <li><a href="/speaking/events/nbpc-2027">NBPC 2027, Raising Rooted Kids in a Disconnected Age</a></li>
+      <li><a href="/speaking/events/collective-conversations-2027">Collective Conversations 2027, Five People, Twelve Weeks</a></li>
       <li><a href="/projects">Projects</a></li>
       <li><a href="/partner">Partner</a></li>
       <li><a href="/press">Press</a></li>
@@ -190,6 +193,24 @@
       </div>
     </div>
   </section>
+
+  <sc-if value="{{ hasEvents }}" hint-placeholder-val="{{ false }}">
+  <section style="padding: 0 40px 60px;">
+    <div style="max-width: 1240px; margin: 0 auto;">
+      <div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: #C7433C; padding-bottom: 22px; border-bottom: 1px solid rgba(232,225,214,0.16);">Upcoming</div>
+      <div>
+        <sc-for list="{{ events }}" as="ev" hint-placeholder-count="0">
+          <a href="{{ ev.pageHref }}" target="{{ ev.pageTarget }}" rel="{{ ev.pageRel }}" style="display: grid; grid-template-columns: 52px minmax(0, 210px) minmax(0, 1fr) 200px; gap: 28px; padding: 26px 0; border-bottom: 1px solid rgba(232,225,214,0.09); align-items: baseline; color: inherit;">
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #C7433C;">{{ ev.index }}</span>
+            <span style="font-size: 22px; line-height: 1.25; color: #F4EEE4;">{{ ev.title }}</span>
+            <span style="color: #B7AFA3;">{{ ev.summary }}</span>
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.14em; color: #8A8279;">{{ ev.formatLabel }}</span>
+          </a>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+  </sc-if>
 
   <section style="padding: 0 40px 60px;">
     <div style="max-width: 1240px; margin: 0 auto;">
@@ -386,15 +407,22 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;: {&quot;width&quot;: 1440, &quot;height&quot;: 900}}">
 class Component extends DCLogic {
-  state = { menuOpen: false };
+  state = { menuOpen: false, events: [] };
   componentDidMount() {
     this._k = (e) => { if (e.key === 'Escape') this.setState({ menuOpen: false }); };
     window.addEventListener('keydown', this._k);
+    if (window.laEngagements) {
+      window.laEngagements.load((err, rows) => {
+        if (!err && rows) this.setState({ events: rows });
+      });
+    }
   }
   componentWillUnmount() { window.removeEventListener('keydown', this._k); }
   renderVals() {
     return {
       menuOpen: this.state.menuOpen,
+      events: this.state.events,
+      hasEvents: this.state.events.length > 0,
       openMenu: () => this.setState({ menuOpen: true }),
       closeMenu: () => this.setState({ menuOpen: false })
     };

@@ -66,7 +66,8 @@ Desktop is about 1440 wide. Mobile is 375 wide. Capture the full page, not only 
 - Use only facts already published on this site.
 - Keep the words "Founder and CEO" exactly.
 - Do not add or expand: 50,000 people and 40 cities, "one of the world's largest", "only synchronous live prayer platform", bestseller and #1 release, Fortune 500, 5C licensing, and unlinked Ebony, Essence, Miami Herald, or "nationally syndicated" mentions.
-- If iToro reach is mentioned, use "30 countries, 6 continents and over 200 cities". Never give user numbers.
+- iToro is out of public beta. Describe it as "a voice-first global prayer platform and community" and link it to https://itoro-app.com. Do not call it a free prayer app, do not give user numbers, and do not use "instantly" or "first app" claims. mbio stays in public beta.
+- If iToro reach is mentioned, use "over 30 countries, 6 continents and over 200 cities". Never give user numbers.
 - The 5C Mutual Care Methodology may be named the way the projects page and the about page already name it. Do not add a licensing claim.
 - Press names on these pages are only outlets that already have an article link.
 

@@ -26,8 +26,8 @@ hand, and—if possible—someone with whom you can grow.
 
 ### Continue growing
 
-- **iToro:** Pray live with people around the world.
-- **MBiO powered by Family Dinner Foundation:** Meet people and find fellowship where
+- **iToro:** A voice-first global prayer platform and community. Over 30 countries, 6 continents and over 200 cities.
+- **mbio powered by Family Dinner Foundation:** Meet people and find fellowship where
   you live.
 - **MaKairos:** Internalize and meditate on Scripture. Coming soon.
 
@@ -55,8 +55,8 @@ genuinely love to hear—reply directly to this note.
 We are also developing additional resources for Bible reading, prayer, and
 fasting. In the meantime:
 
-- Pray with a global community through **iToro**.
-- Meet people and find local fellowship through **MBiO powered by Family Dinner
+- **iToro** is a voice-first global prayer platform and community. Over 30 countries, 6 continents and over 200 cities.
+- Meet people and find local fellowship through **mbio powered by Family Dinner
   Foundation**.
 - Watch for **MaKairos**, a Scripture meditation and internalization tool.
 

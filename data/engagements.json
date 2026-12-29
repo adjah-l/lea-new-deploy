@@ -20,6 +20,56 @@
       "organizer": "National Black Parenting Conference"
     },
     {
+      "title": "Southern Gerontological Society 2027 Annual Meeting & Conference",
+      "role": "Presentation",
+      "talk": "Aging Well Together at the Table: Mutual Care Groups as a Practice Against Loneliness",
+      "start": "2027-04-02T11:00:00-05:00",
+      "end": "2027-04-02T12:00:00-05:00",
+      "timezone": "America/New_York",
+      "displayDate": "Friday, April 2, 2027",
+      "displayTime": "12:00\u00a0to\u00a01:00\u00a0PM\u00a0ET (11:00\u00a0AM\u00a0to\u00a012:00\u00a0PM\u00a0CT)",
+      "conferenceDates": "April 1 to 4, 2027",
+      "format": "in person",
+      "venue": "InterContinental New Orleans",
+      "city": "New Orleans, LA",
+      "address": {
+        "streetAddress": "444 St. Charles Avenue",
+        "addressLocality": "New Orleans",
+        "addressRegion": "LA",
+        "postalCode": "70130",
+        "addressCountry": "US"
+      },
+      "officialUrl": "https://southerngerontologicalsociety.org/events/meeting/",
+      "slug": "sgs-2027",
+      "speakerGraphic": "",
+      "session": "",
+      "organizer": "Southern Gerontological Society"
+    },
+    {
+      "title": "Africa at the Centre of Global Mental Health Conference 2027",
+      "role": "Workshop",
+      "talk": "Five People, One Season: Faith-Rooted Mutual Care Groups as Community Mental Health Infrastructure",
+      "start": "2027-04-07T00:00:00+03:00",
+      "end": "2027-04-09T23:59:00+03:00",
+      "timezone": "America/New_York",
+      "displayDate": "April 7 to 9, 2027",
+      "displayTime": "",
+      "conferenceDates": "April 7 to 9, 2027",
+      "format": "in person",
+      "venue": "Makerere University",
+      "city": "Kampala, Uganda",
+      "address": {
+        "streetAddress": "University Road",
+        "addressLocality": "Kampala",
+        "addressCountry": "UG"
+      },
+      "officialUrl": "https://chuss.mak.ac.ug/acgmhconference2027/",
+      "slug": "acgmh-2027",
+      "speakerGraphic": "",
+      "session": "",
+      "organizer": "College of Humanities and Social Sciences, Makerere University"
+    },
+    {
       "title": "Collective Conversations: Setting Hope in Motion",
       "role": "Workshop",
       "talk": "Five People, Twelve Weeks: Mutual Care as Community Prevention",

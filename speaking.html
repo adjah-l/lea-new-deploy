@@ -18,7 +18,6 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Speaking engagements — Lawrence E. Adjah", "description": "Universities, churches, corporations and conferences. Signature talks on loneliness, belonging and building a life while building a career.", "url": "https://lawrenceadjah.com/speaking", "isPartOf": {"@id": "https://lawrenceadjah.com/#website"}, "about": {"@id": "https://lawrenceadjah.com/#person"}, "inLanguage": "en", "primaryImageOfPage": {"@type": "ImageObject", "url": "https://lawrenceadjah.com/assets/headshot.jpg"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lawrenceadjah.com/"}, {"@type": "ListItem", "position": 2, "name": "Speaking engagements", "item": "https://lawrenceadjah.com/speaking"}]}</script>
 <script src="./support.js"></script>
-<script src="/assets/engagements.js"></script>
 <noscript><style>x-dc{display:none!important}</style></noscript>
 <style>
   /* Runtime-independent fallback. Visible only when the enhancement layer is
@@ -36,6 +35,16 @@
   #la-fallback a { display: block; padding: 15px 0; color: #F4EEE4; text-decoration: none; }
   #la-fallback a:hover { color: #C7433C; }
   #la-fallback .fb-meta { display: block; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: #6E675E; margin-top: 5px; }
+  @media (max-width: 900px) {
+    #speaking-2027 a {
+      grid-template-columns: 34px 1fr !important;
+      gap: 6px 14px !important;
+      padding: 20px 0 !important;
+    }
+    #speaking-2027 a > span:nth-child(2) { font-size: 19px !important; }
+    #speaking-2027 a > span:nth-child(3),
+    #speaking-2027 a > span:nth-child(4) { grid-column: 2 !important; }
+  }
 </style>
 <script>document.documentElement.setAttribute('data-dc', 'pending');</script>
 </head>
@@ -58,15 +67,18 @@
       <li><a href="/speaking/dallas-loneliness-belonging">Dallas loneliness and belonging keynote</a></li>
       <li><a href="/speaking/christian-relationships">Christian relationships keynote</a></li>
       <li><a href="/speaking/social-infrastructure">Social infrastructure and community building</a></li>
-      <li><a href="/speaking/events/nbpc-2027">NBPC 2027, Raising Rooted Kids in a Disconnected Age</a></li>
-      <li><a href="/speaking/events/sgs-2027">SGS 2027, Aging Well Together at the Table</a></li>
-      <li><a href="/speaking/events/acgmh-2027">ACGMH Conference 2027, Five People, One Season</a></li>
-      <li><a href="/speaking/events/collective-conversations-2027">Collective Conversations 2027, Five People, Twelve Weeks</a></li>
       <li><a href="/projects">Projects</a></li>
       <li><a href="/partner">Partner</a></li>
       <li><a href="/press">Press</a></li>
       <li><a href="/media">Media</a></li>
       <li><a href="/request">Invite Lawrence</a></li>
+    </ul>
+    <h2>2027 Speaking</h2>
+    <ul>
+      <li><a href="/speaking/events/nbpc-2027">National Black Parenting Conference (NBPC) 2027<span class="fb-meta">Saturday, February 6, 2027, 8:45 AM CT. Virtual. Raising Rooted Kids in a Disconnected Age.</span></a></li>
+      <li><a href="/speaking/events/sgs-2027">Southern Gerontological Society (SGS) 2027 Annual Meeting<span class="fb-meta">New Orleans, LA, April 1 to 4, 2027. Talk Friday, April 2, 11:00 AM to 12:00 PM CT. Aging Well Together at the Table: Mutual Care Groups as a Practice Against Loneliness.</span></a></li>
+      <li><a href="/speaking/events/acgmh-2027">Africa at the Centre of Global Mental Health Conference (ACGMHC) 2027<span class="fb-meta">Makerere University, Kampala, Uganda, April 7 to 9, 2027. Five People, One Season: Faith-Rooted Mutual Care Groups as Community Mental Health Infrastructure.</span></a></li>
+      <li><a href="/speaking/events/collective-conversations-2027">Collective Conversations: Setting Hope in Motion<span class="fb-meta">Baltimore, MD, May 10 to 11, 2027. Workshop Tuesday, May 11. Five People, Twelve Weeks: Mutual Care as Community Prevention.</span></a></li>
     </ul>
     <p style="margin: 44px 0 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: #6E675E;">&copy; 2026 Lawrence E. Adjah. All rights reserved.</p>
   </div>
@@ -128,6 +140,14 @@
     [style*="grid-template-columns: 52px minmax(0, 210px)"] > span:nth-child(2) {
       font-size: 19px !important;
     }
+    #speaking-2027 a {
+      grid-template-columns: 34px 1fr !important;
+      gap: 6px 14px !important;
+      padding: 20px 0 !important;
+    }
+    #speaking-2027 a > span:nth-child(2) { font-size: 19px !important; }
+    #speaking-2027 a > span:nth-child(3),
+    #speaking-2027 a > span:nth-child(4) { grid-column: 2 !important; }
     [style*="grid-template-columns: minmax(0, 380px)"],
     [style*="grid-template-columns: 150px 1fr"],
     [style*="grid-template-columns: 110px 1fr"] { grid-template-columns: 1fr !important; gap: 6px !important; }
@@ -196,23 +216,37 @@
     </div>
   </section>
 
-  <sc-if value="{{ hasEvents }}" hint-placeholder-val="{{ false }}">
-  <section style="padding: 0 40px 60px;">
+  <section id="speaking-2027" style="padding: 0 40px 60px;">
     <div style="max-width: 1240px; margin: 0 auto;">
-      <div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: #C7433C; padding-bottom: 22px; border-bottom: 1px solid rgba(232,225,214,0.16);">Upcoming</div>
+      <div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: #C7433C; padding-bottom: 22px; border-bottom: 1px solid rgba(232,225,214,0.16);">2027 Speaking</div>
       <div>
-        <sc-for list="{{ events }}" as="ev" hint-placeholder-count="0">
-          <a href="{{ ev.pageHref }}" target="{{ ev.pageTarget }}" rel="{{ ev.pageRel }}" style="display: grid; grid-template-columns: 52px minmax(0, 210px) minmax(0, 1fr) 200px; gap: 28px; padding: 26px 0; border-bottom: 1px solid rgba(232,225,214,0.09); align-items: baseline; color: inherit;">
-            <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #C7433C;">{{ ev.index }}</span>
-            <span style="font-size: 22px; line-height: 1.25; color: #F4EEE4;">{{ ev.title }}</span>
-            <span style="color: #B7AFA3;">{{ ev.summary }}</span>
-            <span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.14em; color: #8A8279;">{{ ev.formatLabel }}</span>
-          </a>
-        </sc-for>
+        <a href="/speaking/events/nbpc-2027" style="display: grid; grid-template-columns: 52px minmax(0, 210px) minmax(0, 1fr) 200px; gap: 28px; padding: 26px 0; border-bottom: 1px solid rgba(232,225,214,0.09); align-items: baseline; color: inherit;">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #C7433C;">001</span>
+          <span style="font-size: 22px; line-height: 1.25; color: #F4EEE4;">NBPC 2027</span>
+          <span style="color: #B7AFA3;">Saturday, February 6, 2027, 8:45 AM CT. Virtual. Raising Rooted Kids in a Disconnected Age.</span>
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.14em; color: #8A8279;">Virtual</span>
+        </a>
+        <a href="/speaking/events/sgs-2027" style="display: grid; grid-template-columns: 52px minmax(0, 210px) minmax(0, 1fr) 200px; gap: 28px; padding: 26px 0; border-bottom: 1px solid rgba(232,225,214,0.09); align-items: baseline; color: inherit;">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #C7433C;">002</span>
+          <span style="font-size: 22px; line-height: 1.25; color: #F4EEE4;">SGS 2027 Annual Meeting</span>
+          <span style="color: #B7AFA3;">New Orleans, LA, April 1 to 4, 2027. Talk Friday, April 2, 11:00 AM to 12:00 PM CT. Aging Well Together at the Table: Mutual Care Groups as a Practice Against Loneliness.</span>
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.14em; color: #8A8279;">New Orleans, LA</span>
+        </a>
+        <a href="/speaking/events/acgmh-2027" style="display: grid; grid-template-columns: 52px minmax(0, 210px) minmax(0, 1fr) 200px; gap: 28px; padding: 26px 0; border-bottom: 1px solid rgba(232,225,214,0.09); align-items: baseline; color: inherit;">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #C7433C;">003</span>
+          <span style="font-size: 22px; line-height: 1.25; color: #F4EEE4;">ACGMHC 2027</span>
+          <span style="color: #B7AFA3;">Makerere University, Kampala, Uganda, April 7 to 9, 2027. Five People, One Season: Faith-Rooted Mutual Care Groups as Community Mental Health Infrastructure.</span>
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.14em; color: #8A8279;">Kampala, Uganda</span>
+        </a>
+        <a href="/speaking/events/collective-conversations-2027" style="display: grid; grid-template-columns: 52px minmax(0, 210px) minmax(0, 1fr) 200px; gap: 28px; padding: 26px 0; border-bottom: 1px solid rgba(232,225,214,0.09); align-items: baseline; color: inherit;">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #C7433C;">004</span>
+          <span style="font-size: 22px; line-height: 1.25; color: #F4EEE4;">Collective Conversations</span>
+          <span style="color: #B7AFA3;">Baltimore, MD, May 10 to 11, 2027. Workshop Tuesday, May 11. Five People, Twelve Weeks: Mutual Care as Community Prevention.</span>
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.14em; color: #8A8279;">Baltimore, MD</span>
+        </a>
       </div>
     </div>
   </section>
-  </sc-if>
 
   <section style="padding: 0 40px 60px;">
     <div style="max-width: 1240px; margin: 0 auto;">
@@ -409,22 +443,15 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;: {&quot;width&quot;: 1440, &quot;height&quot;: 900}}">
 class Component extends DCLogic {
-  state = { menuOpen: false, events: [] };
+  state = { menuOpen: false };
   componentDidMount() {
     this._k = (e) => { if (e.key === 'Escape') this.setState({ menuOpen: false }); };
     window.addEventListener('keydown', this._k);
-    if (window.laEngagements) {
-      window.laEngagements.load((err, rows) => {
-        if (!err && rows) this.setState({ events: rows });
-      });
-    }
   }
   componentWillUnmount() { window.removeEventListener('keydown', this._k); }
   renderVals() {
     return {
       menuOpen: this.state.menuOpen,
-      events: this.state.events,
-      hasEvents: this.state.events.length > 0,
       openMenu: () => this.setState({ menuOpen: true }),
       closeMenu: () => this.setState({ menuOpen: false })
     };

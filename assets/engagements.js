@@ -1,6 +1,6 @@
 /* Upcoming speaking engagements. The list lives in /data/engagements.json.
-   The homepage ticker and the speaking page both read that file in the browser
-   and hide any engagement whose end instant has passed. */
+   The homepage ticker reads that file in the browser and hides any engagement
+   whose end instant has passed. Ticker links go to the on-site event page. */
 (function (global) {
   var PRIVATE_URL = /zoom\.us|zoom\.com|meet\.google\.com|teams\.microsoft\.com|teams\.live\.com|webex\.com/i;
   var PUBLIC_HTTP = /^https?:\/\//i;
@@ -27,7 +27,7 @@
   }
 
   function tickerHref(item) {
-    return publicUrl(item && item.officialUrl) || pageHref(item);
+    return pageHref(item);
   }
 
   function placeLabel(item) {

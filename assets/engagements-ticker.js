@@ -1,6 +1,7 @@
-/* Homepage speaking ticker. Builds one scrolling row from /data/engagements.json.
-   Past engagements (end before now) are left out. Hover, focus, and
-   prefers-reduced-motion all stop the motion. */
+/* Homepage speaking ticker. The four confirmed items are already in the HTML.
+   After load, this rebuilds the row from /data/engagements.json and leaves out
+   past engagements (end before now). Hover, focus, and prefers-reduced-motion
+   all stop the motion. */
 (function () {
   var root = document.getElementById("la-events-ticker");
   if (!root || !window.laEngagements) return;
@@ -82,7 +83,10 @@
 
   window.laEngagements.load(function (err, rows) {
     if (err) {
-      root.hidden = true;
+      if (!root.querySelector("a")) {
+        root.hidden = true;
+        document.documentElement.classList.remove("la-has-events-ticker");
+      }
       return;
     }
     show(rows);
